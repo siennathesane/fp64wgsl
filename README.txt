@@ -38,3 +38,16 @@ It contains these supported functions:
 Other functions are considered to be internal their usage is not advised or supported.
 
 Performance is roughly 30% slower than native f32 for addition, subtraction, and multiplication. For division and square root, performance is about 13× slower than native f32. For trigonometric functions, performance is about 100–500× slower than native f32.
+
+To reference this, use this reference:
+
+@software{satterwhite_fp64wgsl_2026,
+  author       = {Sienna Meridian Satterwhite},
+  title        = {siennathesane/fp64wgsl: v1.0.0},
+  month        = aug,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {v1.0.0},
+  doi          = {10.5281/zenodo.22018377},
+  url          = {https://doi.org/10.5281/zenodo.22018377},
+}
